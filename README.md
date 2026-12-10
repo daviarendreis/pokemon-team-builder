@@ -6,6 +6,8 @@ Data comes from the PokéAPI. It's a static site (React + TypeScript + Vite) wit
 
 **Live:** https://daviarendreis.github.io/pokemon-team-builder/
 
+![Team builder with a full team of six, the base stats table and the saved teams panel](docs/screenshot.png)
+
 > **How this was built:** This project is an experiment in AI agent orchestration. I designed it, set its scope, and reviewed the result, but the code itself was written by AI agents rather than by hand. I'm sharing it as an honest example of that workflow, not as hand-written work.
 
 ## What it does
